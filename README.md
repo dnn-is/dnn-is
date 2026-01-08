@@ -19,14 +19,6 @@ I'm a **Mid-Level QA Engineer** passionate about software quality and test autom
 
 ---
 
-## 📊 GitHub Statistics
-
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=dnn-is&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dnn-is&layout=compact&theme=radical)
-
----
-
 ## 🛠️ Technologies & Tools
 
 ![Java](https://img.shields.io/badge/-Java-007396?logo=java&logoColor=white&style=flat)
